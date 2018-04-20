@@ -19,3 +19,11 @@ A: `label wrap: false`
 **Q: When do I use PHToolbuilder?**
 
 A: It's mostly meant for existing ToolBuilder-based tool. E.g. try `PHToolBuilder new open: Browser`.
+
+---
+
+**Q: I keep getting `MessageNotUnderstood: UndefinedObject>>addClass:`!**
+
+A: Did you overwrite `initialize` and forgot to add `super initialize`?
+
+---
