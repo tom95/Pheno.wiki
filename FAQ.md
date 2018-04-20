@@ -16,6 +16,6 @@ A: `label wrap: false`
 
 ---
 
-**Q: When do I use BTToolbuilder?**
+**Q: When do I use PHToolbuilder?**
 
-A: It's mostly meant for existing ToolBuilder-based tool. E.g. try `BTToolBuilder new open: Browser`.
+A: It's mostly meant for existing ToolBuilder-based tool. E.g. try `PHToolBuilder new open: Browser`.
